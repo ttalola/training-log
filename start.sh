@@ -13,7 +13,7 @@ if [ ! -x .venv/bin/python ]; then
         uv venv --python 3.14 .venv
         uv pip install --python .venv/bin/python -r requirements.txt
     else
-        python3 -m venv .venv
+        /opt/homebrew/bin/python3.14 -m venv .venv
         .venv/bin/pip install -r requirements.txt
     fi
 fi

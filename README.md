@@ -23,7 +23,7 @@ cd ~/apps/training-log
 
 Then open [http://localhost:8080](http://localhost:8080). Stop it with **Ctrl+C**.
 
-The first run creates a project virtualenv in `.venv/` (Python 3.14, via `uv` if installed, otherwise `python3 -m venv`) and installs `requirements.txt`. Later runs start straight away.
+The first run creates a project virtualenv in `.venv/` (Python 3.14, via `uv` if installed, otherwise Homebrew's `python3.14 -m venv`) and installs `requirements.txt`. Later runs start straight away.
 
 > **Why not `python3 app.py`?** Homebrew upgrades `python3` to new versions (it is 3.15 at the time of writing), and packages installed into the old version disappear from the new one — the app then dies with `No module named 'flask'`. The `.venv` pins the app to its own interpreter, so Homebrew upgrades no longer break it.
 
